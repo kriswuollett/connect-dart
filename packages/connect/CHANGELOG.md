@@ -2,6 +2,8 @@
 
 - Support generating code from `.proto` files using editions (proto2 through edition 2024).
 - Require Dart 3.7
+- Update the `protobuf` version constraint to `^6.0.0`. Generated code must be
+  updated with `protoc-gen-dart` v25.0.0 or later.
 
 ## 1.0.0
 
